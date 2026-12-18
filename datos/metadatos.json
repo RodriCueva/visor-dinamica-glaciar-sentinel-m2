@@ -1,0 +1,27 @@
+{
+  "periodo": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "referencia": [
+    2016,
+    2020,
+    2024
+  ],
+  "fuente": "Sentinel-2 M2",
+  "buffer_m": 20.0,
+  "qa_raster": true,
+  "zona_busqueda": "ZONA_BUSQUEDA_500M_V2.zip",
+  "cs_umbral": 0.6,
+  "crs": "EPSG:32718",
+  "procesamiento": "Área cartografiada sin corrección temporal; referencias solo para comparación"
+}
